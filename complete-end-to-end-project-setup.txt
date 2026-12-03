@@ -190,3 +190,4 @@ git commit -m "Add selected Streamlit app files"
 git branch -M main
 git remote add origin https://github.com/DATAHUB-KIT/demo1.git
 git push -u origin main
+#git push -u origin main --force
